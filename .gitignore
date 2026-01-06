@@ -1,0 +1,145 @@
+# ============================================
+# 🔒 중요: 시험 문제 파일 - 절대 업로드 금지!
+# ============================================
+AWS exam.txt
+aws exam.txt
+*exam.txt
+*Exam.txt
+
+# ============================================
+# 🔒 보안 및 인증 정보 - 절대 업로드 금지!
+# ============================================
+# 환경 변수 및 설정 파일
+.env
+.env.*
+.envrc
+*.local
+config.json
+config.yaml
+config.yml
+secrets.json
+secrets.yaml
+secrets.yml
+
+# 인증 정보
+credentials
+credentials.*
+*.pem
+*.key
+*.cert
+*.crt
+*.p12
+*.pfx
+id_rsa
+id_rsa.*
+*.ppk
+
+# AWS 인증
+.aws/
+aws-credentials
+credentials.csv
+
+# API 키
+api_keys.*
+apikeys.*
+*.apikey
+
+# 비밀번호 파일
+passwords.*
+*.password
+auth.*
+
+# 데이터베이스
+*.db
+*.sqlite
+*.sqlite3
+
+# ============================================
+# Python
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# 가상환경
+venv/
+env/
+ENV/
+virtualenv/
+
+# ============================================
+# 빌드 및 배포 파일
+# ============================================
+build/
+dist/
+*.spec
+*.egg-info/
+*.egg
+
+# 앱 파일 (용량이 크므로)
+*.app
+*.exe
+*.dmg
+*.pkg
+
+# ============================================
+# IDE 및 편집기
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# ============================================
+# macOS
+# ============================================
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# ============================================
+# Windows
+# ============================================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ============================================
+# 임시 파일
+# ============================================
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.cache
+AppIcon.iconset/
+create_icon.py
+
+# ============================================
+# 개인 정보 및 데이터
+# ============================================
+personal/
+private/
+confidential/
+*.private
+*.confidential
+user_data/
